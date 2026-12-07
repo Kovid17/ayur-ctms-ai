@@ -1,0 +1,37 @@
+[
+  {
+    "herb": "Gudmar",
+    "modern_drug": "Metformin",
+    "severity": "HIGH",
+    "risk": "Additive blood-sugar lowering effect; high risk of hypoglycemia.",
+    "action": "Monitor fasting blood glucose closely and alert trial investigator."
+  },
+  {
+    "herb": "Guggulu",
+    "modern_drug": "Warfarin",
+    "severity": "HIGH",
+    "risk": "Increased bleeding risk due to antiplatelet interaction.",
+    "action": "Immediate clinician review required; check INR levels."
+  },
+  {
+    "herb": "Ashwagandha",
+    "modern_drug": "Levothyroxine",
+    "severity": "MODERATE",
+    "risk": "May elevate thyroid hormone (T3/T4) levels, causing hyperthyroidism symptoms.",
+    "action": "Monitor TSH/T4 labs every 4 weeks."
+  },
+  {
+    "herb": "Triphala",
+    "modern_drug": "Metformin",
+    "severity": "LOW",
+    "risk": "Mild additive gastrointestinal irritation or loose stools.",
+    "action": "Log adverse event and monitor patient comfort."
+  },
+  {
+    "herb": "Arjuna",
+    "modern_drug": "Amlodipine",
+    "severity": "MODERATE",
+    "risk": "Potential additive blood-pressure lowering (hypotension).",
+    "action": "Monitor systolic/diastolic BP at every visit."
+  }
+]

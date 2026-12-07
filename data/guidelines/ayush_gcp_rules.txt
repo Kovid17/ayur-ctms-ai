@@ -1,0 +1,5 @@
+[CLAUSE AYUSH-GCP-1.1] Informed Consent: Every trial participant must provide written, dated informed consent before any study procedure begins.
+[CLAUSE AYUSH-GCP-2.1] Dual Diagnosis: Ayurveda clinical trial protocols must define the disease using both classical Ayurvedic diagnostic parameters (e.g., Prakriti, Dosha, Rogi-Roga Pariksha) and modern biomedical criteria (ICD-11).
+[CLAUSE AYUSH-GCP-3.1] Intervention Standardization: All polyherbal formulations must document exact botanical ingredients, dosage, Anupana (vehicle/adjuvant), and batch authentication.
+[CLAUSE AYUSH-GCP-4.1] Ethics Committee Approval: No patient enrollment may occur without documented Institutional Ethics Committee (IEC) approval and CTRI registration.
+[CLAUSE AYUSH-GCP-5.1] Adverse Event Reporting: Any serious adverse event (SAE) or high-severity herb-drug interaction must be reported to the Principal Investigator and Ethics Committee within 24 hours.
